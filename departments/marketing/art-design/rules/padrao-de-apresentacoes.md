@@ -17,7 +17,7 @@ source: Equipe de Marketing Group Link One (fontes internas)
 
 > Conteúdo em rascunho. Tudo marcado `[PREENCHER]` ainda não foi cadastrado: agentes não devem inventar esses dados.
 
-- Como gerar: skill `templates-de-marca` (`.claude/skills/templates-de-marca/`).
+- Como gerar: skill `templates-de-marca` (`skills/templates-de-marca/`).
 - Templates oficiais (.pptx), 16:9, em `resources/presentations/<bu>/`, em dois idiomas: `<bu>-template-apresentacao-v1-pt-br.pptx` e `<bu>-template-apresentacao-v1-en.pptx` (group-link-one, sonarprint, dataoris). Utilities usa o template da Group Link One. Recebidos em 14/12/2026.
 - Como usar: abrir o `.pptx` do idioma desejado, duplicar os slides-modelo e trocar o conteúdo, sem alterar layouts nem fontes. Para um novo idioma, duplicar o arquivo e traduzir apenas os textos.
 - A versão EN é tradução literal dos textos de apoio. Os slogans EN são os oficiais (ver `linguagem-e-termos.md`). A assinatura "A Group Link One company" é proposta, pendente de aprovação.

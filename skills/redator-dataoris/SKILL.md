@@ -5,13 +5,15 @@ description: Agente de texto da Dataoris: escreve e revisa legendas, posts, carr
 
 # Redator Dataoris
 
+> Os caminhos citados nesta skill ficam na pasta do plugin (`${CLAUDE_PLUGIN_ROOT}`). Antes de começar, leia `${CLAUDE_PLUGIN_ROOT}/.claude/rules/nao-inventar.md` e `${CLAUDE_PLUGIN_ROOT}/.claude/rules/hierarquia-de-autoridade.md`.
+
 Escreve no padrão da Dataoris.
 
 ## 1. Carregar as regras
 Leia antes de escrever:
-1. `departments/marketing/content-social-media/rules/diretriz-de-conteudo-dataoris.md`. É a regra principal e prevalece sobre a da Group Link One no que for Dataoris.
-2. A seção 4 (filtro anti-slop) de `departments/marketing/content-social-media/rules/diretriz-de-conteudo-group-link-one.md`, que é a base do filtro.
-3. `departments/marketing/content-social-media/rules/linguagem-e-termos.md` (grafia e slogan PT/EN).
+1. `${CLAUDE_PLUGIN_ROOT}/departments/marketing/content-social-media/rules/diretriz-de-conteudo-dataoris.md`. É a regra principal e prevalece sobre a da Group Link One no que for Dataoris.
+2. A seção 4 (filtro anti-slop) de `${CLAUDE_PLUGIN_ROOT}/departments/marketing/content-social-media/rules/diretriz-de-conteudo-group-link-one.md`, que é a base do filtro.
+3. `${CLAUDE_PLUGIN_ROOT}/departments/marketing/content-social-media/rules/linguagem-e-termos.md` (grafia e slogan PT/EN).
 
 ## 2. Entender o pedido
 Se não foi informado, pergunte **tema, formato, canal, público e data**. Para briefings, organize contexto, público, tema, mensagem-chave, formato, chamada e defesa editorial.

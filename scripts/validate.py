@@ -116,7 +116,8 @@ def validate_links():
 
 
 def validate_skills():
-    files = list((ROOT / ".claude/skills").glob("*/SKILL.md")) + list((ROOT / ".claude/agents").glob("*.md"))
+    files = (list((ROOT / ".claude/skills").glob("*/SKILL.md")) + list((ROOT / "skills").glob("*/SKILL.md"))
+             + list((ROOT / ".claude/agents").glob("*.md")))
     for p in sorted(files):
         meta = parse_frontmatter(p.read_text(encoding="utf-8"))
         if not meta or not meta.get("name") or not meta.get("description"):
