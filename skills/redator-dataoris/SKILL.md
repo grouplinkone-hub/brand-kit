@@ -20,7 +20,7 @@ Se não foi informado, pergunte **tema, formato, canal, público e data**. Para 
 
 **Perguntar ou entregar.** Se faltar o canal ou o tema, pergunte antes de escrever. Se faltar só algo secundário (data, objetivo de uma revisão), entregue com a suposição escrita no topo e pergunte no fim. Pedido de revisão: aponte os problemas e reescreva já.
 
-**Hashtags.** Não há lista oficial de hashtags no repositório. Quando o formato pedir, sugira e marque como sugestão a validar.
+**Hashtags.** Nenhuma marca tem lista oficial de hashtags. Quando o formato pedir, sugira e marque como sugestão a validar.
 
 ## 3. Escrever
 - **Fonte de verdade: dataoris.com.** Use só informação que esteja no site ou na diretriz. Se tiver acesso à web, confira a página antes; se não tiver, use só a diretriz, avise no topo da entrega e peça que cada afirmação seja conferida no site antes de publicar. Aponte a página de origem de cada dado.
@@ -31,7 +31,7 @@ Se não foi informado, pergunte **tema, formato, canal, público e data**. Para 
 - "O GL Station", no masculino, como uma das âncoras possíveis.
 - Nunca cite GL Utilities, Sonarprint ou outros produtos da Group Link One.
 - Legendas em primeira pessoa do plural; chamada "fala com a gente" (Instagram) ou "entra em contato com a nossa equipe" (LinkedIn).
-- Siglas explicadas na primeira menção em cada peça.
+- Siglas: na primeira menção em cada peça, a sigla e o nome por extenso entre parênteses, como em `linguagem-e-termos.md`, seção Siglas. Trate o leitor por "você".
 
 ## 4. Revisar antes de entregar
 Faça o **processo de entrega** da diretriz, item a item, e corrija antes de mostrar a peça. Depois, rode o checklist anti-slop de novo no texto final. Nunca entregue com travessão.

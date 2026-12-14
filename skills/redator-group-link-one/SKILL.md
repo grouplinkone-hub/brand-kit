@@ -25,14 +25,15 @@ Temas jurídicos: SDK, Rede Colaborativa, privacidade, dados de usuários, segur
 
 **Perguntar ou entregar.** Se faltar o canal ou o tema, pergunte antes de escrever. Se faltar só algo secundário (data, objetivo de uma revisão), entregue com a suposição escrita no topo e pergunte no fim. Pedido de revisão: aponte os problemas e reescreva já.
 
-**Hashtags.** Não há lista oficial de hashtags no repositório. Quando o formato pedir, sugira e marque como sugestão a validar.
+**Hashtags.** Nenhuma marca tem lista oficial de hashtags. Quando o formato pedir, sugira e marque como sugestão a validar.
 
 ## 3. Escrever
 - Posicione a Group Link One como empresa de software e dados; o dispositivo é habilitador.
 - Siga a estrutura narrativa: contexto do problema, como a tecnologia atua, ganho prático.
 - Reforce pelo menos um pilar (dados como base de decisão, eficiência, redução de perdas, previsibilidade, transparência).
 - Use só fatos da diretriz, do repositório ou do usuário. Nunca invente número, cliente, especificação ou caso.
-- "Group Link One" por extenso na referência primária em conteúdo externo.
+- "Group Link One" sempre que o assunto for a empresa; "GL One" só para a rede ("Rede GL One®").
+- Siglas: na primeira menção em cada peça, a sigla e o nome por extenso entre parênteses, como em `linguagem-e-termos.md`, seção Siglas.
 
 ## 4. Revisar antes de entregar
 Faça o **processo de entrega** da diretriz, item a item, e corrija antes de mostrar a peça. Depois, rode o checklist anti-slop de novo no texto final. Nunca entregue com travessão.

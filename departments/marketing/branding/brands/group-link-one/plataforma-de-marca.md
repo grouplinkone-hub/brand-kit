@@ -8,8 +8,8 @@ department: marketing
 subarea: branding
 business_units: [group-link-one, utilities]
 owner: "@MktGroupLinkOne"
-version: 1.1.0
-updated: 2026-12-09
+version: 1.2.0
+updated: 2026-12-14
 source: Equipe de Marketing Group Link One (fontes internas)
 ---
 
@@ -17,7 +17,7 @@ source: Equipe de Marketing Group Link One (fontes internas)
 
 > Fontes oficiais: *Plataforma da Marca — Group Link One* (PDF, Brand Management) e gl-one-brand-guidelines-2026.pdf. Em caso de divergência, vale a plataforma da marca para posicionamento e o brandbook para identidade visual.
 
-> Em texto, vale a [diretriz de conteúdo da Group Link One](../../../content-social-media/rules/diretriz-de-conteudo-group-link-one.md). Algumas frases desta plataforma ("cobertura incomparável", "maior cobertura do mercado", "conectividade prática", "cobertura de rede superior") são proibidas pela diretriz e não servem de modelo para texto novo.
+> Revisada em 14/12/2026 para o posicionamento 2027: as promessas de cobertura e de "conectividade" do PDF original foram trocadas porque contradizem regras de origem jurídica da [diretriz de conteúdo da Group Link One](../../../content-social-media/rules/diretriz-de-conteudo-group-link-one.md) (não prometer cobertura sem estudo da área; não usar "conectividade" nem enquadramento de telecom). Em texto, vale a diretriz.
 
 **Utilities:** a BU Utilities atende pela marca Group Link One. Esta plataforma vale para as duas, até segunda ordem. Ver [arquitetura de marcas](../../rules/arquitetura-de-marcas.md).
 
@@ -50,14 +50,14 @@ Queremos ser reconhecidos por criar uma categoria própria em AIoT para utilitie
 5. **Agilidade e Precisão:** decisões rápidas, com dados confiáveis e foco em autoridade e excelência operacional.
 
 ## Proposta de valor central
-> "A primeira rede AIoT baseada em software do mundo: simples, inteligente, acessível e com cobertura incomparável."
+> "A primeira rede AIoT baseada em software do mundo: simples, inteligente, acessível e com escala de baixo investimento em infraestrutura."
 
 **Principais diferenciais**
 - Infraestrutura leve: baixo ou zero CAPEX para o cliente.
 - Protocolo proprietário: patenteado, mais confiável.
-- Alcance superior: maior cobertura do mercado.
+- Alcance superior: disponibilidade de leituras avaliada por estudo da área atendida.
 - IA aplicada: do dado à decisão.
-- Conectividade prática: plug-and-play, mesmo em regiões desafiadoras.
+- Telemetria e captação de leituras sem infraestrutura dedicada: plug-and-play, mesmo em regiões desafiadoras.
 
 **Impacto entregue:** redução de perdas de água, energia e gás; eficiência de equipes operacionais; gestão preditiva e estratégica.
 
@@ -97,7 +97,7 @@ Orientação editorial complementar (ficha de Conteúdo & Redes Sociais, documen
 ## Promessa da marca
 > "Conectar tecnologia, impacto e simplicidade para tornar a gestão de recursos mais eficiente, sustentável e com real valor estratégico, hoje e no futuro."
 
-**Garantimos:** soluções práticas com baixo CAPEX; dados com real valor estratégico; cobertura de rede superior; redução de perdas e desperdícios; suporte próximo, ético e eficiente.
+**Garantimos:** soluções práticas com baixo CAPEX; dados com real valor estratégico; Rede Colaborativa que amplia a captação de leituras onde o cliente precisa; redução de perdas e desperdícios; suporte próximo, ético e eficiente.
 
 ## Linhas de assinatura
 - Group Link One • Solutions
