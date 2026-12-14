@@ -13,7 +13,8 @@ Este repositório traz os padrões oficiais de marca da Group Link One (marca-m�
 - Produtos e serviços: `knowledge/products/`
 - Glossário: `knowledge/glossary/`
 - Marcas (plataforma, identidade visual e design system): `departments/marketing/branding/brands/<marca>/`
-- Linguagem, grafia e termos: `departments/marketing/content-social-media/rules/`
+- Diretrizes de conteúdo por marca (regra principal de texto), grafia e termos: `departments/marketing/content-social-media/rules/`
+- Para escrever ou revisar texto de uma marca, use a skill `redator-<marca>`.
 - Apresentações: `departments/marketing/art-design/rules/`
 - Logotipos e templates: `resources/`
 

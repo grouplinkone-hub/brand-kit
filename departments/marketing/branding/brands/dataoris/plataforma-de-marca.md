@@ -8,8 +8,8 @@ department: marketing
 subarea: branding
 business_units: [dataoris]
 owner: "@MktGroupLinkOne"
-version: 1.0.0
-updated: 2026-12-08
+version: 1.1.0
+updated: 2026-12-14
 source: Equipe de Marketing Group Link One (fontes internas)
 ---
 
@@ -39,5 +39,8 @@ Moderna, precisa e inovadora. O visual expressa "tecnologia em estado puro": lin
 
 > "Equilibra sofisticação técnica com uma linguagem simples, moderna e inspiradora. Fala como quem domina profundamente a tecnologia, mas explica como quem quer aproximar — não afastar."
 
-## Proposta de valor, diferenciais, públicos e concorrentes
-[PREENCHER — não constam no brandbook.]
+## Proposta de valor, pilares e público
+Estão na [diretriz de conteúdo da Dataoris](../../../content-social-media/rules/diretriz-de-conteudo-dataoris.md), seções 1 e 3.2, que é a regra de texto da marca e prevalece sobre este documento em linguagem.
+
+## Concorrentes
+[PREENCHER — não constam no brandbook nem na diretriz.]

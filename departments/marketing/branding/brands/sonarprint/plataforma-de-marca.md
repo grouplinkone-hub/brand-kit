@@ -8,8 +8,8 @@ department: marketing
 subarea: branding
 business_units: [sonarprint]
 owner: "@MktGroupLinkOne"
-version: 1.0.0
-updated: 2026-12-08
+version: 1.1.0
+updated: 2026-12-14
 source: Equipe de Marketing Group Link One (fontes internas)
 ---
 
@@ -31,14 +31,10 @@ Revelar a impressão digital invisível do comportamento em inteligência antifr
 ## Personalidade e atributos
 Moderna, precisa e inovadora.
 
-## Tom de voz
-O brandbook não tem seção de tom de voz. A ficha de Conteúdo & Redes Sociais do documento de arquitetura (seção 4.3) indica:
-- confiante e direto;
-- técnico, mas voltado a público de negócio;
-- privacidade por design como princípio central;
-- a marca é uma camada de confiança contínua e adaptativa ao lado do MFA existente, não um substituto.
+## Tom de voz, proposta de valor e público
+Estão na [diretriz de conteúdo da Sonarprint](../../../content-social-media/rules/diretriz-de-conteudo-sonarprint.md), seção 1, que é a regra de texto da marca e prevalece sobre este documento em linguagem. Resumo do tom: institucional, claro, técnico e direto, sem hype e sem promessa vaga.
 
-A ficha também cita frases curtas e declarativas com pares de contraste, o que conflita com o filtro anti-slop. Ver a pendência em `departments/marketing/content-social-media/rules/linguagem-e-termos.md`.
+Atenção: o conceito do símbolo e o posicionamento acima são do brandbook e usam argumentos que a diretriz tirou do posicionamento atual ("rede e sensores IoT próprios" como diferencial, "impossível de falsificar"). Em texto novo, siga a diretriz.
 
-## Proposta de valor, diferenciais, públicos e concorrentes
-[PREENCHER — não constam no brandbook.]
+## Concorrentes
+[PREENCHER — não constam no brandbook nem na diretriz.]

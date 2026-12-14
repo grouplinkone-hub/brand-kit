@@ -10,10 +10,11 @@ description: Aplica a identidade de marca correta (logo, cores, tipografia, tom 
    - `departments/marketing/branding/brands/<bu>/plataforma-de-marca.md` (posicionamento, tom de voz)
    - `departments/marketing/branding/brands/<bu>/identidade-visual.md` (logo, paleta, tipografia)
    - `departments/marketing/branding/brands/<bu>/design-system.md`, quando existir (Group Link One, Sonarprint e Dataoris)
+   - `departments/marketing/content-social-media/rules/diretriz-de-conteudo-<bu>.md` (regra principal de texto; Utilities usa a da Group Link One)
    - `departments/marketing/content-social-media/rules/linguagem-e-termos.md`
    - a regra da subárea da peça (ex.: `art-design/rules/padrao-de-apresentacoes.md`)
 3. Arquivos oficiais (logos, templates) ficam em `resources/`. Use só esses; nunca recrie logo.
 4. Campos `[PREENCHER]`: avise que a informação falta antes de entregar.
 5. Ao entregar, liste quais regras aplicou e de quais arquivos.
 
-Para criar uma peça ou template do zero (apresentação, post, banner, documento), use a skill `templates-de-marca`.
+Para criar uma peça ou template do zero (apresentação, post, banner, documento), use a skill `templates-de-marca`. Para escrever ou revisar texto, use a skill `redator-<marca>`.

@@ -35,7 +35,7 @@ Se o documento da marca estiver com `[PREENCHER]` em algo de que a peça precisa
 - **Logo:** respeite a área de proteção (`x`) e o tamanho mínimo da marca. Versão positiva sobre fundo claro, negativa sobre fundo escuro.
 - **Assinatura:** peças de Dataoris e Sonarprint levam "Uma empresa Group Link One" no encerramento ou rodapé, quando houver espaço. Peças de Utilities já são da marca Group Link One e não levam essa assinatura.
 - **Slogan:** use exatamente como no documento da marca, sem adaptar. Use a versão oficial do idioma da peça (tabela em `departments/marketing/content-social-media/rules/linguagem-e-termos.md`); nunca traduza por conta própria.
-- **Texto:** siga o tom de voz da marca e `departments/marketing/content-social-media/rules/linguagem-e-termos.md`.
+- **Texto:** siga a diretriz de conteúdo da marca (`departments/marketing/content-social-media/rules/diretriz-de-conteudo-<marca>.md`; Utilities usa a da Group Link One), com o processo de entrega dela. Para peças com muito texto, use a skill `redator-<marca>`.
 
 Ferramenta por formato:
 | Formato | Como gerar |
