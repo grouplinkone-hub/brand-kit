@@ -97,7 +97,7 @@ def validate_docs():
                 errors.append(f"{path}: id '{meta['id']}' repetido (também em {ids[meta['id']]})")
             ids[meta["id"]] = path
         meta["path"] = path
-        meta["placeholders"] = text.count("[PREENCHER]")
+        meta["placeholders"] = sum(l.count("[PREENCHER]") for l in text.splitlines() if not l.startswith(">"))
         docs.append(meta)
     return docs
 

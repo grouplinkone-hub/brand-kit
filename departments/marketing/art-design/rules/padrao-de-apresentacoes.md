@@ -28,7 +28,7 @@ source: Equipe de Marketing Group Link One (fontes internas)
 ## Estrutura padrão
 1. Capa — [PREENCHER]
 2. [PREENCHER]
-3. Encerramento / contato — [PREENCHER]. Peças de BU: assinatura "Uma empresa Group Link One".
+3. Encerramento / contato — [PREENCHER]. Peças de Dataoris e Sonarprint: assinatura "Uma empresa Group Link One" (Utilities não leva; ver `branding/rules/arquitetura-de-marcas.md`, regra 6).
 
 ## Regras de layout
 - Máximo de texto por slide: [PREENCHER]
