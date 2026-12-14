@@ -1,0 +1,347 @@
+{
+  "documents": [
+    {
+      "id": "mkt-design-padrao-apresentacoes",
+      "title": "Padrão de apresentações",
+      "type": "business-rule",
+      "classification": "MANDATORY",
+      "status": "draft",
+      "department": "marketing",
+      "subarea": "art-design",
+      "business_units": [
+        "all"
+      ],
+      "owner": "@MktGroupLinkOne",
+      "version": "0.2.0",
+      "updated": "2026-12-08",
+      "path": "departments/marketing/art-design/rules/padrao-de-apresentacoes.md",
+      "placeholders": 13
+    },
+    {
+      "id": "brand-dataoris-design-system",
+      "title": "Design system — Dataoris DS",
+      "type": "brand",
+      "classification": "MANDATORY",
+      "status": "in_review",
+      "department": "marketing",
+      "subarea": "branding",
+      "business_units": [
+        "dataoris"
+      ],
+      "owner": "@MktGroupLinkOne",
+      "version": "0.1.0",
+      "updated": "2026-12-14",
+      "path": "departments/marketing/branding/brands/dataoris/design-system.md",
+      "placeholders": 0
+    },
+    {
+      "id": "brand-dataoris-identidade-visual",
+      "title": "Identidade visual — Dataoris",
+      "type": "brand",
+      "classification": "MANDATORY",
+      "status": "in_review",
+      "department": "marketing",
+      "subarea": "branding",
+      "business_units": [
+        "dataoris"
+      ],
+      "owner": "@MktGroupLinkOne",
+      "version": "1.0.0",
+      "updated": "2026-12-08",
+      "path": "departments/marketing/branding/brands/dataoris/identidade-visual.md",
+      "placeholders": 0
+    },
+    {
+      "id": "brand-dataoris-plataforma",
+      "title": "Plataforma de marca — Dataoris",
+      "type": "brand",
+      "classification": "MANDATORY",
+      "status": "in_review",
+      "department": "marketing",
+      "subarea": "branding",
+      "business_units": [
+        "dataoris"
+      ],
+      "owner": "@MktGroupLinkOne",
+      "version": "1.0.0",
+      "updated": "2026-12-08",
+      "path": "departments/marketing/branding/brands/dataoris/plataforma-de-marca.md",
+      "placeholders": 0
+    },
+    {
+      "id": "brand-group-link-one-design-system",
+      "title": "Design system — GL One DS (interfaces)",
+      "type": "brand",
+      "classification": "MANDATORY",
+      "status": "in_review",
+      "department": "marketing",
+      "subarea": "branding",
+      "business_units": [
+        "group-link-one",
+        "utilities"
+      ],
+      "owner": "@MktGroupLinkOne",
+      "version": "0.2.0",
+      "updated": "2026-12-09",
+      "path": "departments/marketing/branding/brands/group-link-one/design-system.md",
+      "placeholders": 0
+    },
+    {
+      "id": "brand-group-link-one-identidade-visual",
+      "title": "Identidade visual — Group Link One",
+      "type": "brand",
+      "classification": "MANDATORY",
+      "status": "in_review",
+      "department": "marketing",
+      "subarea": "branding",
+      "business_units": [
+        "group-link-one",
+        "utilities"
+      ],
+      "owner": "@MktGroupLinkOne",
+      "version": "1.1.0",
+      "updated": "2026-12-09",
+      "path": "departments/marketing/branding/brands/group-link-one/identidade-visual.md",
+      "placeholders": 1
+    },
+    {
+      "id": "brand-group-link-one-plataforma",
+      "title": "Plataforma de marca — Group Link One",
+      "type": "brand",
+      "classification": "MANDATORY",
+      "status": "in_review",
+      "department": "marketing",
+      "subarea": "branding",
+      "business_units": [
+        "group-link-one",
+        "utilities"
+      ],
+      "owner": "@MktGroupLinkOne",
+      "version": "1.1.0",
+      "updated": "2026-12-09",
+      "path": "departments/marketing/branding/brands/group-link-one/plataforma-de-marca.md",
+      "placeholders": 0
+    },
+    {
+      "id": "brand-sonarprint-design-system",
+      "title": "Design system — Sonarprint DS",
+      "type": "brand",
+      "classification": "MANDATORY",
+      "status": "in_review",
+      "department": "marketing",
+      "subarea": "branding",
+      "business_units": [
+        "sonarprint"
+      ],
+      "owner": "@MktGroupLinkOne",
+      "version": "0.2.0",
+      "updated": "2026-12-14",
+      "path": "departments/marketing/branding/brands/sonarprint/design-system.md",
+      "placeholders": 0
+    },
+    {
+      "id": "brand-sonarprint-identidade-visual",
+      "title": "Identidade visual — Sonarprint",
+      "type": "brand",
+      "classification": "MANDATORY",
+      "status": "in_review",
+      "department": "marketing",
+      "subarea": "branding",
+      "business_units": [
+        "sonarprint"
+      ],
+      "owner": "@MktGroupLinkOne",
+      "version": "1.0.0",
+      "updated": "2026-12-08",
+      "path": "departments/marketing/branding/brands/sonarprint/identidade-visual.md",
+      "placeholders": 0
+    },
+    {
+      "id": "brand-sonarprint-plataforma",
+      "title": "Plataforma de marca — Sonarprint",
+      "type": "brand",
+      "classification": "MANDATORY",
+      "status": "in_review",
+      "department": "marketing",
+      "subarea": "branding",
+      "business_units": [
+        "sonarprint"
+      ],
+      "owner": "@MktGroupLinkOne",
+      "version": "1.0.0",
+      "updated": "2026-12-08",
+      "path": "departments/marketing/branding/brands/sonarprint/plataforma-de-marca.md",
+      "placeholders": 0
+    },
+    {
+      "id": "brand-utilities-identidade-visual",
+      "title": "Identidade visual — Utilities",
+      "type": "brand",
+      "classification": "MANDATORY",
+      "status": "in_review",
+      "department": "marketing",
+      "subarea": "branding",
+      "business_units": [
+        "utilities"
+      ],
+      "owner": "@MktGroupLinkOne",
+      "version": "0.2.0",
+      "updated": "2026-12-09",
+      "path": "departments/marketing/branding/brands/utilities/identidade-visual.md",
+      "placeholders": 0
+    },
+    {
+      "id": "brand-utilities-plataforma",
+      "title": "Plataforma de marca — Utilities",
+      "type": "brand",
+      "classification": "MANDATORY",
+      "status": "in_review",
+      "department": "marketing",
+      "subarea": "branding",
+      "business_units": [
+        "utilities"
+      ],
+      "owner": "@MktGroupLinkOne",
+      "version": "0.2.0",
+      "updated": "2026-12-09",
+      "path": "departments/marketing/branding/brands/utilities/plataforma-de-marca.md",
+      "placeholders": 0
+    },
+    {
+      "id": "mkt-branding-arquitetura-de-marcas",
+      "title": "Arquitetura de marcas",
+      "type": "business-rule",
+      "classification": "MANDATORY",
+      "status": "in_review",
+      "department": "marketing",
+      "subarea": "branding",
+      "business_units": [
+        "all"
+      ],
+      "owner": "@MktGroupLinkOne",
+      "version": "1.2.0",
+      "updated": "2026-12-14",
+      "path": "departments/marketing/branding/rules/arquitetura-de-marcas.md",
+      "placeholders": 0
+    },
+    {
+      "id": "mkt-conteudo-linguagem-e-termos",
+      "title": "Linguagem, grafia e termos proibidos",
+      "type": "business-rule",
+      "classification": "MANDATORY",
+      "status": "draft",
+      "department": "marketing",
+      "subarea": "content-social-media",
+      "business_units": [
+        "all"
+      ],
+      "owner": "@MktGroupLinkOne",
+      "version": "1.2.1",
+      "updated": "2026-12-14",
+      "path": "departments/marketing/content-social-media/rules/linguagem-e-termos.md",
+      "placeholders": 0
+    },
+    {
+      "id": "corp-group-link-one",
+      "title": "Group Link One e suas BUs",
+      "type": "reference",
+      "classification": "REFERENCE",
+      "status": "draft",
+      "department": "corporate",
+      "subarea": "none",
+      "business_units": [
+        "all"
+      ],
+      "owner": "@MktGroupLinkOne",
+      "version": "0.1.0",
+      "updated": "2026-12-08",
+      "path": "knowledge/corporate/group-link-one.md",
+      "placeholders": 6
+    },
+    {
+      "id": "glossario",
+      "title": "Glossário",
+      "type": "glossary",
+      "classification": "REFERENCE",
+      "status": "draft",
+      "department": "corporate",
+      "subarea": "none",
+      "business_units": [
+        "all"
+      ],
+      "owner": "@MktGroupLinkOne",
+      "version": "0.1.0",
+      "updated": "2026-12-08",
+      "path": "knowledge/glossary/glossario.md",
+      "placeholders": 5
+    },
+    {
+      "id": "prod-dataoris",
+      "title": "Produtos e serviços — Dataoris",
+      "type": "reference",
+      "classification": "REFERENCE",
+      "status": "draft",
+      "department": "corporate",
+      "subarea": "none",
+      "business_units": [
+        "dataoris"
+      ],
+      "owner": "@MktGroupLinkOne",
+      "version": "0.1.0",
+      "updated": "2026-12-08",
+      "path": "knowledge/products/dataoris.md",
+      "placeholders": 5
+    },
+    {
+      "id": "prod-group-link-one",
+      "title": "Produtos e serviços — Group Link One",
+      "type": "reference",
+      "classification": "REFERENCE",
+      "status": "draft",
+      "department": "corporate",
+      "subarea": "none",
+      "business_units": [
+        "group-link-one"
+      ],
+      "owner": "@MktGroupLinkOne",
+      "version": "0.1.0",
+      "updated": "2026-12-08",
+      "path": "knowledge/products/group-link-one.md",
+      "placeholders": 5
+    },
+    {
+      "id": "prod-sonarprint",
+      "title": "Produtos e serviços — Sonarprint",
+      "type": "reference",
+      "classification": "REFERENCE",
+      "status": "draft",
+      "department": "corporate",
+      "subarea": "none",
+      "business_units": [
+        "sonarprint"
+      ],
+      "owner": "@MktGroupLinkOne",
+      "version": "0.1.0",
+      "updated": "2026-12-08",
+      "path": "knowledge/products/sonarprint.md",
+      "placeholders": 5
+    },
+    {
+      "id": "prod-utilities",
+      "title": "Produtos e serviços — Utilities",
+      "type": "reference",
+      "classification": "REFERENCE",
+      "status": "draft",
+      "department": "corporate",
+      "subarea": "none",
+      "business_units": [
+        "utilities"
+      ],
+      "owner": "@MktGroupLinkOne",
+      "version": "0.1.0",
+      "updated": "2026-12-08",
+      "path": "knowledge/products/utilities.md",
+      "placeholders": 5
+    }
+  ]
+}
