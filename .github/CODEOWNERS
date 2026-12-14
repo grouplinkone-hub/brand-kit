@@ -1,0 +1,12 @@
+# Quem aprova Pull Requests em cada pasta. Manter em sincronia com governance/ownership/responsaveis.md.
+# Troque pelos usuários ou times de cada subárea, ex.: @grouplinkone-hub/branding
+
+*                                             @MktGroupLinkOne
+/governance/                                  @MktGroupLinkOne
+/.claude/                                     @MktGroupLinkOne
+/departments/marketing/audiovisual/           @MktGroupLinkOne
+/departments/marketing/branding/              @MktGroupLinkOne
+/departments/marketing/content-social-media/  @MktGroupLinkOne
+/departments/marketing/art-design/            @MktGroupLinkOne
+/departments/marketing/performance-growth/    @MktGroupLinkOne
+/departments/marketing/strategy-governance/   @MktGroupLinkOne

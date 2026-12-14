@@ -1,0 +1,12 @@
+# Arquivos temporários do Office
+~$*
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+# Python
+__pycache__/
+# Material bruto enviado para ingestão (não vai para o GitHub)
+_material/
+# Configuração pessoal do Claude Code
+.claude/settings.local.json
