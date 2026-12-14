@@ -20,7 +20,7 @@ Marque cada item. Item que não puder ser cumprido vai na lista de pendências d
 - [ ] Tom de voz da marca (se documentado)
 - [ ] Grafia correta das marcas
 - [ ] Nenhum número, cliente, case ou dado inventado
-- [ ] Assinatura "Uma empresa Group Link One" nas peças de BU, quando couber
+- [ ] Assinatura "Uma empresa Group Link One" nas peças de Dataoris e Sonarprint, quando couber (Utilities não leva: a marca já é a Group Link One)
 
 ## Técnico
 - [ ] Tamanho e proporção do formato (`formatos.md`)

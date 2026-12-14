@@ -15,7 +15,7 @@
       "version": "0.2.0",
       "updated": "2026-12-08",
       "path": "departments/marketing/art-design/rules/padrao-de-apresentacoes.md",
-      "placeholders": 13
+      "placeholders": 12
     },
     {
       "id": "brand-dataoris-design-system",
@@ -256,7 +256,7 @@
       "version": "0.1.0",
       "updated": "2026-12-08",
       "path": "knowledge/corporate/group-link-one.md",
-      "placeholders": 6
+      "placeholders": 5
     },
     {
       "id": "glossario",
@@ -273,7 +273,7 @@
       "version": "0.1.0",
       "updated": "2026-12-08",
       "path": "knowledge/glossary/glossario.md",
-      "placeholders": 5
+      "placeholders": 4
     },
     {
       "id": "prod-dataoris",
@@ -290,7 +290,7 @@
       "version": "0.1.0",
       "updated": "2026-12-08",
       "path": "knowledge/products/dataoris.md",
-      "placeholders": 5
+      "placeholders": 4
     },
     {
       "id": "prod-group-link-one",
@@ -307,7 +307,7 @@
       "version": "0.1.0",
       "updated": "2026-12-08",
       "path": "knowledge/products/group-link-one.md",
-      "placeholders": 5
+      "placeholders": 4
     },
     {
       "id": "prod-sonarprint",
@@ -324,7 +324,7 @@
       "version": "0.1.0",
       "updated": "2026-12-08",
       "path": "knowledge/products/sonarprint.md",
-      "placeholders": 5
+      "placeholders": 4
     },
     {
       "id": "prod-utilities",
@@ -341,7 +341,7 @@
       "version": "0.1.0",
       "updated": "2026-12-08",
       "path": "knowledge/products/utilities.md",
-      "placeholders": 5
+      "placeholders": 4
     }
   ]
 }

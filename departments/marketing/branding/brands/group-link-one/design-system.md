@@ -44,7 +44,7 @@ Tokens (cores, tipografia, espaçamento, raios, sombras, layout, z-index; temas 
 13. Foco: contorno de 2 px com `color-focus-ring`. Movimento rápido e funcional (120 a 320 ms), sem animações decorativas.
 14. Ícones: Phosphor Icons, peso regular, 18 a 22 px, pelo componente `Icon`. Sem emoji e sem ícones desenhados à mão.
 15. Imagens: ilustrações planas nas cores da marca para onboarding e estados vazios. Sem fotos de pessoas, sem grão, sem gradientes.
-16. Logos: use os PNG oficiais do design system. Versão positiva em fundo claro, negativa em fundo navy ou escuro. Nunca recolorir, esticar ou redesenhar; respeite a área de proteção (no mínimo a altura das letras "ONE").
+16. Logos: em interfaces, use os PNG oficiais do design system; em peças de marca, vetores e impressos, use os arquivos oficiais de `resources/images/brands/group-link-one/` (do Brand DAM, com preenchimento correto). Versão positiva em fundo claro, negativa em fundo navy ou escuro. Nunca recolorir, esticar ou redesenhar; respeite a área de proteção (no mínimo a altura das letras "ONE").
 
 ## Versões de logo no GL One DS
 O grupo **Logos** do GL One DS tem 6 arquivos PNG com fundo transparente. No nome dos arquivos, `pos` é a **versão positiva** e `neg` é a **versão negativa** do logo, as mesmas versões do brandbook (p. 3). Versão positiva sobre fundo claro; versão negativa sobre navy ou tema escuro.
