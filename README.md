@@ -4,28 +4,34 @@ Padrões oficiais de marca da **Group Link One** e das BUs **Utilities**, **Sona
 
 Este repositório é gerado a partir do repositório interno de Marketing da Group Link One. Correções e sugestões: fale com a equipe de Marketing.
 
-## Como usar
+## Como instalar (Claude Code)
 
-Você precisa do [Git](https://git-scm.com/downloads) e do [Claude Code](https://claude.com/claude-code) instalados.
+O brand kit é um plugin do Claude Code. Instale uma vez e ele funciona em qualquer pasta, sem baixar o repositório.
+
+No Claude Code (terminal ou aba Code do app do Claude), digite:
 
 ```
-git clone https://github.com/grouplinkone-hub/brand-kit.git
-cd brand-kit
-claude
+/plugin marketplace add grouplinkone-hub/brand-kit
 ```
 
-Dentro da pasta, o Claude Code carrega o `CLAUDE.md`, as regras de `.claude/rules/` e as skills de `.claude/skills/`. Exemplos de pedido:
+```
+/plugin install brand-kit@grouplinkone
+```
+
+Depois, rode `/reload-plugins` ou abra uma conversa nova. Pronto: é só pedir. Exemplos:
 
 - "Quais são as cores oficiais da Sonarprint?"
 - "Monta uma apresentação da Dataoris em inglês sobre o nosso posicionamento."
 - "Faz um post de LinkedIn da Group Link One no padrão da marca."
-- "Revisa este texto com as regras de linguagem da GL One."
+- "Revisa este texto com as regras de linguagem da Group Link One."
 - "Escreve uma legenda de LinkedIn da Sonarprint sobre account takeover."
 - "Faz um carrossel da Dataoris sobre atribuição física para varejo."
 
-Para pegar a versão mais recente: `git pull`.
+As skills também podem ser chamadas pelo nome, por exemplo `/brand-kit:redator-dataoris`.
 
-Sem o Claude Code, os arquivos também podem ser baixados direto: botão **Code → Download ZIP** nesta página.
+**Atualizar:** digite `/plugin`, vá em **Installed**, escolha `brand-kit` e clique em **Update now**. Para receber as atualizações sozinho, em `/plugin` → **Marketplaces** → `grouplinkone`, ative a atualização automática.
+
+**Sem o Claude Code:** os arquivos podem ser baixados direto, no botão **Code → Download ZIP** desta página.
 
 ## Agentes de texto
 
@@ -45,6 +51,7 @@ Temas que envolvem SDK, Rede Colaborativa, privacidade, dados de usuários, cobe
 
 | Pasta | Conteúdo |
 |---|---|
+| `.claude-plugin/` | Arquivos de instalação do plugin |
 | `departments/marketing/branding/brands/<marca>/` | Plataforma de marca, identidade visual e design system de cada marca |
 | `departments/marketing/branding/rules/` | Arquitetura de marcas (assinatura, convivência entre marcas) |
 | `departments/marketing/art-design/rules/` | Padrão de apresentações |
@@ -52,7 +59,7 @@ Temas que envolvem SDK, Rede Colaborativa, privacidade, dados de usuários, cobe
 | `resources/presentations/<marca>/` | Templates de apresentação .pptx em português e inglês |
 | `knowledge/` | Visão do grupo, produtos e glossário |
 | `departments/marketing/content-social-media/rules/` | Diretrizes de conteúdo por marca, grafia, slogans e termos proibidos |
-| `.claude/` | Skills `redator-group-link-one`, `redator-sonarprint`, `redator-dataoris`, `templates-de-marca`, `aplicar-identidade-bu` e `consultar-knowledge-hub` |
+| `skills/` | Skills do plugin: `redator-group-link-one`, `redator-sonarprint`, `redator-dataoris`, `templates-de-marca`, `aplicar-identidade-bu` e `consultar-knowledge-hub` |
 
 Utilities usa a marca, os logotipos e os templates da Group Link One.
 

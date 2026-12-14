@@ -5,7 +5,7 @@ Quando duas fontes divergirem, vale a de nível mais alto:
 1. Corporate Policies (`type: policy`, em `knowledge/corporate/`)
 2. Department Business Rules (`type: business-rule`)
 3. Operational Procedures (`type: procedure`)
-4. Agent Instructions & Skills (`.claude/skills/`)
+4. Agent Instructions & Skills (`skills/`)
 5. Drafts & Experimental (`status: draft` ou `classification: EXPERIMENTAL`)
 
 - Agentes nunca substituem uma regra aprovada por interpretação própria.

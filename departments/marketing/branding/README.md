@@ -15,4 +15,4 @@
 | `references/` | Referências e materiais de apoio (`type: reference`) |
 | `brands/<bu>/` | Plataforma de marca e identidade visual de cada marca |
 
-As skills de marca ficam em `.claude/skills/`.
+As skills de marca ficam em `skills/` (plugin do Claude Code).
