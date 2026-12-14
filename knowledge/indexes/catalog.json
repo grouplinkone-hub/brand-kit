@@ -63,8 +63,8 @@
         "dataoris"
       ],
       "owner": "@MktGroupLinkOne",
-      "version": "1.0.0",
-      "updated": "2026-12-08",
+      "version": "1.1.0",
+      "updated": "2026-12-14",
       "path": "departments/marketing/branding/brands/dataoris/plataforma-de-marca.md",
       "placeholders": 0
     },
@@ -168,8 +168,8 @@
         "sonarprint"
       ],
       "owner": "@MktGroupLinkOne",
-      "version": "1.0.0",
-      "updated": "2026-12-08",
+      "version": "1.1.0",
+      "updated": "2026-12-14",
       "path": "departments/marketing/branding/brands/sonarprint/plataforma-de-marca.md",
       "placeholders": 0
     },
@@ -225,6 +225,58 @@
       "placeholders": 0
     },
     {
+      "id": "mkt-conteudo-diretriz-dataoris",
+      "title": "Diretriz de conteúdo Dataoris 2027 (posicionamento e filtro anti-slop)",
+      "type": "business-rule",
+      "classification": "MANDATORY",
+      "status": "approved",
+      "department": "marketing",
+      "subarea": "content-social-media",
+      "business_units": [
+        "dataoris"
+      ],
+      "owner": "@MktGroupLinkOne",
+      "version": "1.0.0",
+      "updated": "2026-12-14",
+      "path": "departments/marketing/content-social-media/rules/diretriz-de-conteudo-dataoris.md",
+      "placeholders": 0
+    },
+    {
+      "id": "mkt-conteudo-diretriz-group-link-one",
+      "title": "Diretriz de conteúdo Group Link One 2027 (posicionamento e filtro anti-slop)",
+      "type": "business-rule",
+      "classification": "MANDATORY",
+      "status": "approved",
+      "department": "marketing",
+      "subarea": "content-social-media",
+      "business_units": [
+        "group-link-one",
+        "utilities"
+      ],
+      "owner": "@MktGroupLinkOne",
+      "version": "1.0.0",
+      "updated": "2026-12-14",
+      "path": "departments/marketing/content-social-media/rules/diretriz-de-conteudo-group-link-one.md",
+      "placeholders": 0
+    },
+    {
+      "id": "mkt-conteudo-diretriz-sonarprint",
+      "title": "Diretriz de conteúdo Sonarprint 2027 (posicionamento e filtro anti-slop)",
+      "type": "business-rule",
+      "classification": "MANDATORY",
+      "status": "approved",
+      "department": "marketing",
+      "subarea": "content-social-media",
+      "business_units": [
+        "sonarprint"
+      ],
+      "owner": "@MktGroupLinkOne",
+      "version": "1.0.0",
+      "updated": "2026-12-14",
+      "path": "departments/marketing/content-social-media/rules/diretriz-de-conteudo-sonarprint.md",
+      "placeholders": 0
+    },
+    {
       "id": "mkt-conteudo-linguagem-e-termos",
       "title": "Linguagem, grafia e termos proibidos",
       "type": "business-rule",
@@ -236,7 +288,7 @@
         "all"
       ],
       "owner": "@MktGroupLinkOne",
-      "version": "1.2.1",
+      "version": "2.0.0",
       "updated": "2026-12-14",
       "path": "departments/marketing/content-social-media/rules/linguagem-e-termos.md",
       "placeholders": 0
@@ -253,10 +305,10 @@
         "all"
       ],
       "owner": "@MktGroupLinkOne",
-      "version": "0.1.0",
-      "updated": "2026-12-08",
+      "version": "0.2.0",
+      "updated": "2026-12-14",
       "path": "knowledge/corporate/group-link-one.md",
-      "placeholders": 5
+      "placeholders": 1
     },
     {
       "id": "glossario",
@@ -287,10 +339,10 @@
         "dataoris"
       ],
       "owner": "@MktGroupLinkOne",
-      "version": "0.1.0",
-      "updated": "2026-12-08",
+      "version": "0.2.0",
+      "updated": "2026-12-14",
       "path": "knowledge/products/dataoris.md",
-      "placeholders": 4
+      "placeholders": 1
     },
     {
       "id": "prod-group-link-one",
@@ -304,10 +356,10 @@
         "group-link-one"
       ],
       "owner": "@MktGroupLinkOne",
-      "version": "0.1.0",
-      "updated": "2026-12-08",
+      "version": "0.2.0",
+      "updated": "2026-12-14",
       "path": "knowledge/products/group-link-one.md",
-      "placeholders": 4
+      "placeholders": 1
     },
     {
       "id": "prod-sonarprint",
@@ -321,10 +373,10 @@
         "sonarprint"
       ],
       "owner": "@MktGroupLinkOne",
-      "version": "0.1.0",
-      "updated": "2026-12-08",
+      "version": "0.2.0",
+      "updated": "2026-12-14",
       "path": "knowledge/products/sonarprint.md",
-      "placeholders": 4
+      "placeholders": 1
     },
     {
       "id": "prod-utilities",
@@ -338,10 +390,10 @@
         "utilities"
       ],
       "owner": "@MktGroupLinkOne",
-      "version": "0.1.0",
-      "updated": "2026-12-08",
+      "version": "0.2.0",
+      "updated": "2026-12-14",
       "path": "knowledge/products/utilities.md",
-      "placeholders": 4
+      "placeholders": 1
     }
   ]
 }

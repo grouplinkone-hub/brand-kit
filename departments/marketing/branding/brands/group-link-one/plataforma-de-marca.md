@@ -17,6 +17,8 @@ source: Equipe de Marketing Group Link One (fontes internas)
 
 > Fontes oficiais: *Plataforma da Marca — Group Link One* (PDF, Brand Management) e gl-one-brand-guidelines-2026.pdf. Em caso de divergência, vale a plataforma da marca para posicionamento e o brandbook para identidade visual.
 
+> Em texto, vale a [diretriz de conteúdo da Group Link One](../../../content-social-media/rules/diretriz-de-conteudo-group-link-one.md). Algumas frases desta plataforma ("cobertura incomparável", "maior cobertura do mercado", "conectividade prática", "cobertura de rede superior") são proibidas pela diretriz e não servem de modelo para texto novo.
+
 **Utilities:** a BU Utilities atende pela marca Group Link One. Esta plataforma vale para as duas, até segunda ordem. Ver [arquitetura de marcas](../../rules/arquitetura-de-marcas.md).
 
 ## Papel no grupo
