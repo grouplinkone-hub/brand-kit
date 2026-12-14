@@ -8,7 +8,7 @@ department: marketing
 subarea: content-social-media
 business_units: [sonarprint]
 owner: "@MktGroupLinkOne"
-version: 1.0.0
+version: 1.1.0
 updated: 2026-12-14
 source: Equipe de Marketing Group Link One (fontes internas)
 ---
@@ -24,6 +24,8 @@ Em tudo que for texto, esta diretriz prevalece sobre o brandbook, a plataforma d
 **Identidade.** A Sonarprint é uma marca independente do grupo Group Link One, especializada em antifraude por confiança contínua e adaptativa (continuous adaptive trust). É uma camada que lê sinais comportamentais no dispositivo, do dispositivo, da rede e de proximidade, reavalia o risco a cada interação e devolve uma Trust Decision fácil de explicar: permitir, desafiar ou bloquear.
 
 A Sonarprint não se confunde com a Dataoris nem com a GL Utilities, que são marcas e produtos independentes. A Group Link One aparece apenas como assinatura: "Uma empresa Group Link One".
+
+O slogan da marca é "A impressão digital do comportamento". A expressão "aparelho certo, lugar certo, hora certa" é da proposta de valor e está liberada, apesar da regra contra paralelismo triplo do filtro anti-slop.
 
 **Proposta de valor.** Senha, código por SMS e biometria confirmam quem o usuário diz ser, e senhas vazam, são repassadas e burladas. A Sonarprint acrescenta a presença do aparelho certo, no lugar certo, na hora certa, algo que o fraudador não consegue imitar. O resultado é uma prova contínua de confiança, sem expor dados pessoais.
 
@@ -167,7 +169,7 @@ Vale o filtro da [diretriz da Group Link One](diretriz-de-conteudo-group-link-on
 
 ### 4.1 Regras de forma
 - Maiúsculas só no início de frases e em nomes próprios. Siglas mantêm a grafia original (GPS, SDK, SIEM, MFA).
-- Siglas: na primeira menção, escreva o significado em português, por exemplo autenticação em múltiplos fatores (MFA). Vale em cada peça: legenda e arte são lidas separadamente.
+- Siglas: na primeira menção, escreva a sigla e, entre parênteses, o nome por extenso, por exemplo MFA (autenticação em múltiplos fatores). Vale em cada peça: legenda e arte são lidas separadamente. Siglas de uso cotidiano (SMS, app, Wi-Fi e similares) não precisam de explicação. Grafia por extenso das siglas mais usadas: [linguagem e termos](linguagem-e-termos.md#siglas).
 - Evite a mesma palavra em curta distância.
 - Evite preposições empilhadas ("no dispositivo, do dispositivo e da rede") sem explicar a diferença.
 

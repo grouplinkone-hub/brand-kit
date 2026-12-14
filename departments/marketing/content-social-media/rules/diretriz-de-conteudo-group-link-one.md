@@ -8,7 +8,7 @@ department: marketing
 subarea: content-social-media
 business_units: [group-link-one, utilities]
 owner: "@MktGroupLinkOne"
-version: 1.0.0
+version: 1.1.0
 updated: 2026-12-14
 source: Equipe de Marketing Group Link One (fontes internas)
 ---
@@ -58,7 +58,7 @@ Posicionamento central: a Group Link One é empresa de software e plataforma de 
 | Rede | "Rede GL One®" ou "rede colaborativa de coleta e telemetria industrial" | LoRaWAN (não é o protocolo da Group Link One), OTA, atualização remota de firmware | |
 | Protocolo | "BLE" (Bluetooth Low Energy) como protocolo físico | LoRaWAN como protocolo da Group Link One | |
 | Integrações | "integração via MQTT ou Batch" | SCADA, ERP ou GIS como argumentos de integração disponíveis hoje | |
-| Nome da empresa | "Group Link One" por extenso na referência primária | "GL Utilities" como nome da empresa; "GL One" em assinatura de autoria; abreviações em conteúdo externo | |
+| Nome da empresa | "Group Link One" sempre que o assunto for a empresa como um todo. "GL One" é reservado à rede ("Rede GL One®") | "GL Utilities" como nome da empresa; "GL One" para falar da empresa ou em assinatura de autoria | |
 
 **Perdas de água, gás e energia.** Nunca use "vazamento" como argumento genérico. Cada segmento tem um perfil de perda:
 - Água: vazamentos, fraudes, ligações clandestinas, erros de medição.
@@ -66,7 +66,7 @@ Posicionamento central: a Group Link One é empresa de software e plataforma de 
 - Energia: perdas técnicas e não técnicas, fraudes, furtos, falhas de equipamento.
 
 **Vocabulário de telecomunicações (evitar).** A Group Link One não é operadora nem empresa de telecom.
-- Nunca: transmissão, tráfego, sinal, cobertura, gateway, operadora, conectividade, comunicação entre dispositivos, e "rede" fora do nome próprio "Rede Colaborativa".
+- Nunca: transmissão, tráfego, sinal, cobertura, gateway, operadora, conectividade, comunicação entre dispositivos, e "rede" fora dos nomes "Rede GL One®", "Rede Colaborativa" e "rede colaborativa de coleta e telemetria industrial".
 - Use: telemetria, medição remota, captação de leituras, disponibilização da leitura, adensamento.
 
 **Nomes oficiais dos alarmes.**
@@ -196,7 +196,7 @@ Regras:
 - ML e Pulse: não mencionar indicações de uso específico.
 - Energy L3: não é comercializado; não mencionar.
 - Dispositivos de energia comercializados: PIMA, NBR e Pulsado.
-- O diferencial da bateria não é "até 10 anos" (padrão de mercado). É entregar 10 anos sem comprometer a frequência de envio: concorrentes enviam 1 a 2 vezes por dia; a Group Link One envia a cada 4 minutos.
+- O diferencial da bateria não é "até 10 anos" (padrão de mercado). É entregar 10 anos sem comprometer a frequência de envio: concorrentes enviam 1 a 2 vezes por dia; a Group Link One envia a cada 5 minutos. O intervalo de 5 minutos pode ser citado também fora do argumento de bateria (por exemplo, na frequência das leituras exibidas na plataforma).
 - Aviso de marcas obrigatório: DIEHL, SAGA, ITRON, ACCELL, LAO, ACTARIS e HIDROMETER são marcas de terceiros.
 
 ## 8. Rede Group Link One: arquitetura em camadas
@@ -212,7 +212,7 @@ Conteúdo já validado pela Diretoria Comercial. Itens que dependem de validaç�
 | Camada | Papel | Exemplos |
 |---|---|---|
 | 1. SDK no aplicativo do contratante | Principal meio de captação. Quando o cliente não tem aplicativo, a Group Link One oferece o Consumo Inteligente em white label | Aplicativo da companhia de saneamento ou da distribuidora de energia, de atendimento ao consumidor ou das equipes de campo |
-| 2. Rede Colaborativa GL One® | Backup e adensamento: continuidade quando o aplicativo do contratante não capta bem e mais cobertura em regiões de interesse | Aplicativos parceiros de diferentes mercados com o SDK e aplicativos próprios da Group Link One |
+| 2. Rede Colaborativa GL One® | Backup e adensamento: continuidade quando o aplicativo do contratante não capta bem e ampliação da captação de leituras em regiões de interesse | Aplicativos parceiros de diferentes mercados com o SDK e aplicativos próprios da Group Link One |
 | 3. Elementos complementares | Uso pontual em lacunas de adensamento, avaliadas caso a caso | Repetidores (individualização de condomínios), gateway fixo de baixo custo por Ethernet ou chip, amplificador de sinal |
 
 Frase-chave: o meio de captação é o SDK no aplicativo do contratante. A Rede Colaborativa é o backup e o motor de adensamento. Elementos complementares completam onde for necessário.

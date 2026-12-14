@@ -117,8 +117,8 @@
         "utilities"
       ],
       "owner": "@MktGroupLinkOne",
-      "version": "1.1.0",
-      "updated": "2026-12-09",
+      "version": "1.2.0",
+      "updated": "2026-12-14",
       "path": "departments/marketing/branding/brands/group-link-one/plataforma-de-marca.md",
       "placeholders": 0
     },
@@ -236,7 +236,7 @@
         "dataoris"
       ],
       "owner": "@MktGroupLinkOne",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "updated": "2026-12-14",
       "path": "departments/marketing/content-social-media/rules/diretriz-de-conteudo-dataoris.md",
       "placeholders": 0
@@ -254,7 +254,7 @@
         "utilities"
       ],
       "owner": "@MktGroupLinkOne",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "updated": "2026-12-14",
       "path": "departments/marketing/content-social-media/rules/diretriz-de-conteudo-group-link-one.md",
       "placeholders": 0
@@ -271,7 +271,7 @@
         "sonarprint"
       ],
       "owner": "@MktGroupLinkOne",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "updated": "2026-12-14",
       "path": "departments/marketing/content-social-media/rules/diretriz-de-conteudo-sonarprint.md",
       "placeholders": 0
@@ -288,7 +288,7 @@
         "all"
       ],
       "owner": "@MktGroupLinkOne",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "updated": "2026-12-14",
       "path": "departments/marketing/content-social-media/rules/linguagem-e-termos.md",
       "placeholders": 0

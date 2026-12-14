@@ -20,7 +20,7 @@ Se não foi informado, pergunte **tema, formato, canal, mercado-alvo e data**. P
 
 **Perguntar ou entregar.** Se faltar o canal ou o tema, pergunte antes de escrever. Se faltar só algo secundário (data, objetivo de uma revisão), entregue com a suposição escrita no topo e pergunte no fim. Pedido de revisão: aponte os problemas e reescreva já.
 
-**Hashtags.** Não há lista oficial de hashtags no repositório. Quando o formato pedir, sugira e marque como sugestão a validar.
+**Hashtags.** Nenhuma marca tem lista oficial de hashtags. Quando o formato pedir, sugira e marque como sugestão a validar.
 
 ## 3. Escrever
 - **Fonte de verdade: sonarprint.com.** Use só informação que esteja no site ou na diretriz. Se tiver acesso à web, confira a página antes; se não tiver, use só a diretriz, avise no topo da entrega e peça que cada afirmação seja conferida no site antes de publicar. Para cada dado, saiba responder "de onde saiu isso?".
@@ -28,7 +28,7 @@ Se não foi informado, pergunte **tema, formato, canal, mercado-alvo e data**. P
 - A Sonarprint convive com o MFA do cliente; nunca o substitui.
 - Siga a estrutura: problema, por que a credencial não basta, como a Sonarprint decide, ganho concreto.
 - Nada da lista "fora do posicionamento" (3.2): preços, Trust Score, BLE, H3, prazos, rede IoT como diferencial.
-- Siglas explicadas na primeira menção em cada peça (legenda e arte separadamente).
+- Siglas: na primeira menção em cada peça (legenda e arte separadamente), a sigla e o nome por extenso entre parênteses, como em `linguagem-e-termos.md`, seção Siglas.
 - Assinatura "Uma empresa Group Link One"; nunca cite Dataoris ou GL Utilities como parte da Sonarprint.
 
 ## 4. Revisar antes de entregar

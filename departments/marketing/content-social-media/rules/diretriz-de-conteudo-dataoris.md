@@ -8,7 +8,7 @@ department: marketing
 subarea: content-social-media
 business_units: [dataoris]
 owner: "@MktGroupLinkOne"
-version: 1.0.0
+version: 1.1.0
 updated: 2026-12-14
 source: Equipe de Marketing Group Link One (fontes internas)
 ---
@@ -29,7 +29,7 @@ A Dataoris, empresa da Group Link One, assina "Uma empresa Group Link One". Data
 
 **Proposta de valor.** O analytics tradicional enxerga cada clique e para na porta da loja. Produtos digitais entendem sessões, telas, eventos e conversões, e perdem o rastro quando a pessoa fecha o app e entra no mundo físico. A Dataoris atravessa essa porta: transforma presença, deslocamento e permanência em eventos comparáveis e acionáveis, e entrega essa leitura ao backend, ao CRM e ao BI que o cliente já usa.
 
-**Tom e voz.** Institucional, claro, técnico e direto, sem hype e sem promessa vaga. Transmite tecnologia concreta, dados confiáveis e aplicação real no negócio. Quem lê decide sobre marketing, produto, dados ou engenharia: explique o cenário antes de falar da plataforma e nunca pressuponha que o leitor já conhece a Dataoris. Sempre conecte a tecnologia a um ganho prático e específico para o público.
+**Tom e voz.** Institucional, claro, técnico e direto, sem hype e sem promessa vaga. Transmite tecnologia concreta, dados confiáveis e aplicação real no negócio. Quem lê decide sobre marketing, produto, dados ou engenharia: explique o cenário antes de falar da plataforma e nunca pressuponha que o leitor já conhece a Dataoris. Sempre conecte a tecnologia a um ganho prático e específico para o público. Trate o leitor por "você".
 
 **Público.** Decisores e times que vivem do movimento das pessoas no mundo real.
 
@@ -136,9 +136,11 @@ Vale o filtro da [diretriz da Group Link One](diretriz-de-conteudo-group-link-on
 | 11 | Registro acadêmico | "Haja vista que..." | "Porque..." |
 | 12 | Abertura e fechamento genéricos | "de modo geral", "em síntese", "em suma", clichê moralizante | Abrir pela lacuna e fechar com a consequência; variar o tamanho dos parágrafos |
 
+As enumerações dos exemplos aprovados desta diretriz ("campanha, lead ou insight", "mensurável, comparável e otimizável", "o backend, o CRM e o BI") estão liberadas. O padrão 3 proíbe orações espelhadas, não listas de substantivos.
+
 ### 4.1 Regras de forma
 - Maiúsculas só no início de frases e em nomes próprios. Siglas mantêm a grafia original (SDK, GPS, POI, H3, CRM, BI, LGPD, BLE).
-- Siglas: na primeira menção, escreva o significado em português, por exemplo ponto de interesse (POI). Vale em cada peça: legenda e arte são lidas separadamente.
+- Siglas: na primeira menção, escreva a sigla e, entre parênteses, o nome por extenso, por exemplo POI (ponto de interesse). Vale em cada peça: legenda e arte são lidas separadamente. Siglas de uso cotidiano (SMS, app, Wi-Fi e similares) não precisam de explicação. Grafia por extenso das siglas mais usadas: [linguagem e termos](linguagem-e-termos.md#siglas).
 - Evite a mesma palavra em curta distância.
 - Primeira pessoa do plural em legendas ("passamos", "conversamos", "captamos"): a voz da marca fala como time.
 
